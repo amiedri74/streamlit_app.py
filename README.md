@@ -6,7 +6,7 @@ A small Python monitoring service and Streamlit dashboard for tracking public pe
 
 - Runs a daily permit check from `main.py` or an on-demand check from the Streamlit dashboard.
 - Normalizes permit records into SQLite with `permit_number`, `city`, `address`, `issue_date`, `license_number`, `contractor_name`, `permit_type`, `status`, `source_url`, `first_seen`, and `last_seen` fields.
-- Sends an email alert only when newly discovered permits are inserted.
+- Sends an email alert for newly discovered permits and keeps alerts pending for retry if SMTP delivery fails.
 - Provides a dashboard with totals, searchable permit history, and CSV export.
 
 ## Setup
