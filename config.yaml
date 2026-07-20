@@ -1,0 +1,21 @@
+{
+  "license_number": "981578",
+  "database_path": "database.db",
+  "run_time": "06:00",
+  "alert_email": {
+    "enabled": false,
+    "smtp_host": "smtp.example.com",
+    "smtp_port": 587,
+    "username": "",
+    "password": "",
+    "from_addr": "permits@example.com",
+    "to_addrs": ["owner@example.com"]
+  },
+  "sources": [
+    {"name": "ladbs", "enabled": true},
+    {"name": "la_county", "enabled": false},
+    {"name": "glendale", "enabled": false},
+    {"name": "pasadena", "enabled": false},
+    {"name": "burbank", "enabled": false}
+  ]
+}
